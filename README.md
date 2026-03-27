@@ -20,25 +20,10 @@ SAHU is a premium, beautifully crafted frontend e-commerce platform primarily fo
   - `js/script.js` powers all DOM updates, checkout validation logic, tab switching, and popup animations.
 - Google Fonts (`Cormorant Garamond` & `DM Sans`).
 
-## 🚀 Getting Started
 
-To launch the project on your local machine:
-
-1. **Clone or Download the Repository:** Save the folder locally.
-2. **Start a Local Server:**
-   Using `npx`:
-   ```bash
-   npx serve
-   ```
-   Or using standard Python:
-   ```bash
-   python -m http.server 3000
-   ```
-   *(Alternatively, just double-click `index.html` on your desktop—but a local server is recommended to prevent any browser CORS issues with importing modules or data.)*
-3. **Open:** Open `http://localhost:3000` (or whichever port your server dictates) in your preferred browser.
 
 ## 📂 Project Structure
-
+ 
 ```text
 e-commerce/
  ├── index.html           # Main entry point holding the structural elements
